@@ -5,21 +5,21 @@
 class SlackCli < Formula
   desc "Read-only Slack CLI for fetching messages, threads, and history"
   homepage "https://github.com/natikgadzhi/slack-cli"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.11.0/slack-cli_0.11.0_darwin_amd64.zip"
-      sha256 "cad67c3577a2d997cd85d0a9b08b60cd794e1f3d14352bb2415b047b82b0ce89"
+      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.12.0/slack-cli_0.12.0_darwin_amd64.zip"
+      sha256 "43d0161cc33c3a9ee882040412392fb82a5924aa04f0afc515b4d105d6c50f68"
 
       define_method(:install) do
         bin.install "slack-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.11.0/slack-cli_0.11.0_darwin_arm64.zip"
-      sha256 "13b6c0dc482f2b695c7fba1b239ab0a74f9c546b43eb78cb0dea32443a81baf0"
+      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.12.0/slack-cli_0.12.0_darwin_arm64.zip"
+      sha256 "0e31bc07747e417ff0c991ab88876c079338f5cb392977277b0ab6471844f616"
 
       define_method(:install) do
         bin.install "slack-cli"
@@ -29,15 +29,15 @@ class SlackCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.11.0/slack-cli_0.11.0_linux_amd64.tar.gz"
-      sha256 "c6c1dcb419725ffc23abb3f16cc1e75d67ec935229372f572197eea1f5a29024"
+      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.12.0/slack-cli_0.12.0_linux_amd64.tar.gz"
+      sha256 "32360bd3ab6c08a880a6bb138bfb8e899e3c3d4e09bb90087848af94d4bed55d"
       define_method(:install) do
         bin.install "slack-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.11.0/slack-cli_0.11.0_linux_arm64.tar.gz"
-      sha256 "823bc5db6d90be06feb8bbc5dc16691e2169c281309b93b9955b93f61b3ffe56"
+      url "https://github.com/natikgadzhi/slack-cli/releases/download/v0.12.0/slack-cli_0.12.0_linux_arm64.tar.gz"
+      sha256 "4ef6ab559562e1e7d021eaf7a1e0306ff8db0124b8be873ea470d492a0f39e9a"
       define_method(:install) do
         bin.install "slack-cli"
       end
